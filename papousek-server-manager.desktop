@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Papousek Server Manager
+Exec=papousek-server-manager
+Icon=network-server
+Terminal=false
+Categories=System;Network;
